@@ -1,0 +1,26 @@
+{
+  "items": [
+    {
+      "title": "<b>예시A모터스</b>",
+      "link": "",
+      "category": "교통,수송&gt;오토바이",
+      "description": "",
+      "telephone": "",
+      "address": "경상북도 경산시 하양읍 가상 주소 1",
+      "roadAddress": "경상북도 경산시 하양읍 가상 도로 1",
+      "mapx": 1288200000,
+      "mapy": 359100000
+    },
+    {
+      "title": "예시D 전기자전거",
+      "link": "",
+      "category": "쇼핑&gt;자전거",
+      "description": "",
+      "telephone": "",
+      "address": "경상북도 경산시 서부1동 가상 주소 4",
+      "roadAddress": "경상북도 경산시 서부1동 가상 도로 4",
+      "mapx": 1287300000,
+      "mapy": 358300000
+    }
+  ]
+}

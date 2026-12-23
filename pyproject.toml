@@ -1,0 +1,55 @@
+[project]
+name = "regional-target-analyzer"
+version = "0.1.1"
+description = "지역별 영업 타깃 분석 도구 / Regional Target Analyzer"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "fastapi==0.115.6",
+  "uvicorn[standard]==0.34.0",
+  "sqlalchemy==2.0.36",
+  "pydantic==2.10.4",
+  "pydantic-settings==2.7.1",
+  "httpx==0.28.1",
+  "python-dotenv==1.0.1",
+  "openpyxl==3.1.5",
+  "platformdirs==4.3.6",
+  "keyring==25.6.0",
+  "pywebview==5.3.2",
+  "pyinstaller==6.11.1",
+]
+
+[build-system]
+requires = ["setuptools>=75.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["backend"]
+include = ["app*"]
+
+[project.optional-dependencies]
+dev = [
+  "pytest==8.3.4",
+  "pytest-cov==6.0.0",
+  "ruff==0.8.4",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["backend/tests"]
+pythonpath = ["backend"]
+addopts = "-q"
+markers = [
+  "live_api: calls real external APIs using local credentials",
+  "live_diagnostic: calls real external APIs and records diagnostic failures safely",
+  "live_exact_age: calls MOIS exact-age dataset 15097972 with local credentials",
+  "live_success: requires real external APIs to satisfy live success criteria",
+  "live_business_regions: verifies representative SEMAS business regions with local credentials",
+  "local_state: depends on local non-CI SQLite state or generated exports",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+ignore = ["E501"]

@@ -1,0 +1,26 @@
+{
+  "documents": [
+    {
+      "region_type": "B",
+      "address_name": "경상북도 경산시 하양읍 금락리",
+      "region_1depth_name": "경상북도",
+      "region_2depth_name": "경산시",
+      "region_3depth_name": "하양읍",
+      "region_4depth_name": "",
+      "code": "4729025021",
+      "x": 128.82,
+      "y": 35.91
+    },
+    {
+      "region_type": "H",
+      "address_name": "경상북도 경산시 하양읍",
+      "region_1depth_name": "경상북도",
+      "region_2depth_name": "경산시",
+      "region_3depth_name": "하양읍",
+      "region_4depth_name": "",
+      "code": "4729025300",
+      "x": 128.82,
+      "y": 35.91
+    }
+  ]
+}

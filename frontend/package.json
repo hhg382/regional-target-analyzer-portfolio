@@ -1,0 +1,31 @@
+{
+  "name": "regional-target-analyzer-frontend",
+  "version": "0.1.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5174 --strictPort",
+    "build": "tsc -b && vite build",
+    "typecheck": "tsc -b",
+    "lint": "tsc -b --pretty false",
+    "test": "vitest run",
+    "test:e2e": "playwright test --grep-invert @live"
+  },
+  "dependencies": {
+    "lucide-react": "0.468.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.60.0",
+    "@testing-library/jest-dom": "6.6.3",
+    "@testing-library/react": "16.1.0",
+    "@types/react": "18.3.17",
+    "@types/react-dom": "18.3.5",
+    "@vitejs/plugin-react": "6.0.2",
+    "jsdom": "25.0.1",
+    "typescript": "5.7.2",
+    "vite": "8.0.16",
+    "vitest": "4.1.8"
+  }
+}
